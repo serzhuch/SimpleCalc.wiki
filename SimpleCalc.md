@@ -1,7 +1,8 @@
 Welcome to the SimpleCalc wiki!
 
 This is my first console program on Python.
-![interface](https://1drv.ms/u/s!AlDIKblCDKuAgZgNFJcymydD8JmUgA)
+
+![](https://user-images.githubusercontent.com/48378794/58748517-b479b200-8482-11e9-8253-97ba86556ddb.png)
 
 Used:
 1. Python 3
